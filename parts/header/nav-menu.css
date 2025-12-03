@@ -1,0 +1,91 @@
+/* NAV MENU */
+.menu-main-menu-container {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+}
+
+ul.menu {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    padding: 0;
+    list-style: none;
+}
+
+ul.menu li {
+    position: relative;
+}
+
+ul.menu>li>a {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    color: #2b2b2b;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    letter-spacing: .05em;
+}
+
+ul.menu>li>a:hover,
+ul.menu>li.current-menu-item>a,
+ul.menu>li.current_page_item>a {
+    color: #000;
+}
+
+ul.menu>li>a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    width: 80%;
+    height: 2px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #ffffff 0%, #fcd2a2 30%, #080000c9 50%, #fcd2a2 70%, #ffffff 100%);
+    transition: transform 220ms cubic-bezier(.2, .8, .2, 1);
+}
+
+ul.menu>li>a:hover::after,
+ul.menu>li.current-menu-item>a::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+ul.menu li.menu-item-has-children>.sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    margin: 0;
+    padding: 0.35rem 0;
+    background: #fde1c2;
+    border-radius: 1px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+}
+
+ul.menu li:hover>.sub-menu,
+ul.menu li.hover-open>.sub-menu,
+ul.menu li:focus-within>.sub-menu {
+    display: block;
+}
+
+ul.menu .sub-menu li {
+    display: block;
+    white-space: nowrap;
+}
+
+ul.menu .sub-menu li a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #222;
+    text-decoration: none;
+    transition: background 120ms ease;
+    transform: scale(1);
+}
+
+ul.menu .sub-menu li a:hover {
+    background: rgba(0, 0, 0, 0.04);
+}

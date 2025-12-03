@@ -1,0 +1,20 @@
+.et-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: rgb(255, 248, 235);
+    border-radius: 0 0 5px 5px;
+    border: 1px solid #ddd;
+    padding: 3rem 4rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.footer-widget {
+    flex: 1 1 calc(33.333% - 10px);
+    margin: 5px;
+    min-width: 200px;
+}

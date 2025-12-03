@@ -1,0 +1,101 @@
+.commentlist {
+    list-style: none;
+    margin-top: 1.5em;
+    padding: 0;
+}
+
+.commentlist>li{
+    margin-bottom: 2em;
+    border-bottom: 1px solid #fcd2a2;
+    padding: 0 .5em 1em;
+}
+
+#comments {
+    margin-block-end: 0;
+}
+
+.comment-body {
+    margin-bottom: .9em;
+}
+
+.comment-author {
+    font-weight: bold;
+    font-size: .9em;
+    color: #b85c00;
+}
+
+.comment-author cite a {
+    font-style: normal;
+    text-decoration: none;
+}
+
+.comment-meta {
+    font-size: 0.7em;
+    color: #2b2b2b;
+    margin-bottom: 0.5em;
+}
+
+.comment-body p {
+    font-size: .9em;
+    margin-block-start: 0em;
+    margin-block-end: .2em;
+}
+
+.comment-content {
+    margin: 0.5em 0 0 0;
+    line-height: 1.6;
+}
+
+.comment-reply-link {
+    font-size: .9em;
+    color: #b85c00;
+    text-decoration: underline;
+    margin-left: 1em;
+}
+
+.comment-reply-title {
+    margin-block-end: 0;
+    margin-block-start: 2em;
+}
+
+.logged-in-as {
+    font-size: 0.85em;
+    margin: 0;
+}
+
+.comment-form {
+    font-size: .9em;
+}
+.comment-form .required {
+    color: #b85c00;
+}
+
+.comment-form input,
+.comment-form textarea {
+    width: 100%;
+    padding: 0.7em 1em;
+    margin-bottom: 1em;
+    border-radius: 5px;
+    border: none;
+    background: #fff;
+    font-size: 1em;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    font-family: inherit;
+
+}
+
+.comment-form input[type="submit"] {
+    padding: .6em 2em;
+    width: auto;
+    border-radius: 5px;
+    border: none;
+    background: #ffffff;
+    color: 2b2b2b;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.comment-form input[type="submit"]:hover {
+    transform: translateY(0.4px);
+    box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.12);
+}

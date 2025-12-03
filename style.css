@@ -1,0 +1,45 @@
+/**
+ * Theme Name:        My Theme
+ * Theme URI:         https://example.com/my-theme
+ * Description:       My theme is created as part of a school project in the class CMS. This is made for wordpress.
+ * Version:           1.0.0
+ * Author:            Emilie
+ * Author URI:        https://example.com
+ * Tags:              block-patterns, full-site-editing
+ * Text Domain:       my-theme
+ * Domain Path:       /assets/lang
+ * Tested up to:      6.4
+ * Requires at least: 6.2
+ * Requires PHP:      7.4
+ * License:           GNU General Public License v2.0 or later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ */
+
+/* IMPORTS */
+
+
+/* RESETS */
+img,
+svg,
+video,
+object {
+    max-width: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
